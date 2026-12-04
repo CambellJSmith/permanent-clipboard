@@ -1,0 +1,18 @@
+{
+  "name": "permanent-clipboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Firefox extension that saves text snippets you can paste from the right-click menu or toolbar.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CambellJSmith/permanent-clipboard.git"
+  },
+  "homepage": "https://github.com/CambellJSmith/permanent-clipboard",
+  "scripts": {
+    "start": "npx --yes web-ext run --source-dir extension",
+    "test": "node --test \"test/*.test.js\"",
+    "lint": "npx --yes web-ext lint --source-dir extension",
+    "build": "npx --yes web-ext build --source-dir extension --artifacts-dir dist --filename permanent-clipboard-{version}.zip --overwrite-dest"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "Permanent Clipboard",
+  "version": "1.0.0",
+  "description": "Save text you paste often, then paste it anywhere from the right-click menu or the toolbar.",
+  "homepage_url": "https://github.com/CambellJSmith/permanent-clipboard",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "permissions": [
+    "menus",
+    "activeTab",
+    "scripting",
+    "clipboardWrite",
+    "clipboardRead",
+    "notifications",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "lib.js",
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_popup": "ui/popup.html",
+    "default_title": "Permanent Clipboard",
+    "default_area": "navbar",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+V"
+      },
+      "description": "Open Permanent Clipboard"
+    }
+  },
+  "options_ui": {
+    "page": "ui/manage.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "permanent-clipboard@local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

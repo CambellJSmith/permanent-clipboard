@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Permanent Clipboard</title>
+  <link rel="stylesheet" href="ui.css">
+  <script src="../lib.js" defer></script>
+  <script src="ui.js" defer></script>
+  <script src="manage.js" defer></script>
+</head>
+<body data-mode="page">
+  <main>
+    <header class="page-header">
+      <img src="../icons/icon.svg" alt="" width="44" height="44">
+      <div>
+        <h1>Permanent Clipboard</h1>
+        <p class="sub">Text you paste often, always one click away.</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <div id="app"></div>
+    </section>
+
+    <section class="card help">
+      <h2>Pasting a snippet</h2>
+      <ul>
+        <li><strong>Right-click</strong> a text field, choose <em>Permanent Clipboard</em>, then the snippet. It's typed in where your cursor is.</li>
+        <li>Or click the toolbar button, or press <kbd id="shortcut">Alt+Shift+V</kbd>, type a few letters to find a snippet and press <kbd>Enter</kbd>.</li>
+        <li>If you aren't in a text field, the snippet is copied instead, ready to paste anywhere with <kbd>Ctrl+V</kbd>.</li>
+        <li>To save text from a page, select it, right-click and choose <em>Save selection as snippet</em>.</li>
+        <li>Drag snippets, or use <kbd>Alt+↑</kbd> / <kbd>Alt+↓</kbd>, to change their order. The right-click menu uses the same order.</li>
+      </ul>
+      <p class="hint">To change the keyboard shortcut, open <code>about:addons</code>, click the gear menu and choose <em>Manage Extension Shortcuts</em>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Backup</h2>
+      <p class="hint">Snippets are kept in this Firefox profile. Export them to a file to keep a backup or copy them to another computer. Importing adds to your snippets and skips any you already have.</p>
+      <div class="row-buttons">
+        <button id="export" type="button">Export to file…</button>
+        <button id="import" type="button">Import from file…</button>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
