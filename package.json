@@ -1,6 +1,6 @@
 {
   "name": "permanent-clipboard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Firefox extension that saves text snippets you can paste from the right-click menu or toolbar.",
   "license": "MIT",
